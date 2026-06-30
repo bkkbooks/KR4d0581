@@ -1,0 +1,112 @@
+canonical_identifier: bkk:krp/KR4d0581/v1
+canonical_location: https://kanripo.org/bkk/KR4d0581/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 性情集
+  date: '2015-08-25 00:15:16.286762'
+  source:
+    repository: kanripo
+    path: KR4d0581
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR4d0581_000.yaml, hash: 'sha256:3e02c74705934965c68d06aeaa3c44aa4a7ef2c45c2896997059c803934d91fa'}
+  - {seq: 1, filename: KR4d0581_001.yaml, hash: 'sha256:4609aed7069567ce9ef0f6803637737cbbbde4543f4bcae822b14de4d0ea415c'}
+  - {seq: 2, filename: KR4d0581_002.yaml, hash: 'sha256:c9d480a862e9d9f3d2af77bc7a402c8da97d870cce523d1e1e97c6d1ba5ed683'}
+  - {seq: 3, filename: KR4d0581_003.yaml, hash: 'sha256:e5a06ad88eb1bfbde226122b5f7b7a8dba604b5cb11e31542c3c0afaf9f651fc'}
+  - {seq: 4, filename: KR4d0581_004.yaml, hash: 'sha256:8f42f9195641335e941c6e4ab8d0d82f1e2765f3c7ac204f7037f125d8924da7'}
+  - {seq: 5, filename: KR4d0581_005.yaml, hash: 'sha256:52fa5493960b6747addc4f24b5eca836de23e2fe7d28fde862ed866f1d485b83'}
+  - {seq: 6, filename: KR4d0581_006.yaml, hash: 'sha256:66f093d1956579d623e09231ceb06f95b2232c30428d2832f6410bc27d7df773'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4d0581_000.markers.yaml, hash: 'sha256:1d87ea0da1615dfaa290775f539be2968b6d2b1fbf8e9f3f915a062cb308b938'}
+  - {seq: 1, role: markers, filename: assets/KR4d0581_001.markers.yaml, hash: 'sha256:99ea6e8aaeb2f112be5c765610dc89a701c2f8b3f01961e12427f527c8c7ec3e'}
+  - {seq: 2, role: markers, filename: assets/KR4d0581_002.markers.yaml, hash: 'sha256:e62ae91dc627de0c0f6526abf638ee5583496abad00c4258b15c5bd596edc747'}
+  - {seq: 3, role: markers, filename: assets/KR4d0581_003.markers.yaml, hash: 'sha256:af13fba1d9e3b00c761ded3e8f16aaa06968ce247087f33a11531780cb69741d'}
+  - {seq: 4, role: markers, filename: assets/KR4d0581_004.markers.yaml, hash: 'sha256:6a32c22f309df27809cde0a8affb76fb07f4cb06081f0716f67615a6d7a9d3a9'}
+  - {seq: 5, role: markers, filename: assets/KR4d0581_005.markers.yaml, hash: 'sha256:162467a00114ad2fb532f97f1d9ac924538a38d4dc0e424e4b1a5c34cc8779f6'}
+  - {seq: 6, role: markers, filename: assets/KR4d0581_006.markers.yaml, hash: 'sha256:948be95fcc61b55ca0e1bfc362bc912e4264ad962db47534bf8cf1526b6915cc'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4d0581_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 329
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4d0581_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 3645
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4d0581_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 2759
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4d0581_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 3120
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4d0581_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 3438
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4d0581_WYG_005-1a
+    span:
+    - body
+    - 0
+    - 3752
+  label: 卷五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4d0581_WYG_006-1a
+    span:
+    - body
+    - 0
+    - 2667
+  label: 卷六
+  type: section
+  level: 1
+hash: sha256:14134391192a441bd5ca30af2df1b581b490066e540c0cd15816cfd23eba60b6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
